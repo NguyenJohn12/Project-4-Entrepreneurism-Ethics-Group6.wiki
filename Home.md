@@ -34,11 +34,11 @@ This project explores the ethical, cultural, and societal implications of such a
 
 ## Wiki Sections
 
-1. [Ethical Business Plan](./1_Ethical_Business_Plan)  
-2. [Cultural Policy](./2_Cultural_Policy)  
-3. [Ethics Policy](./3_Ethics_Policy)  
-4. [YouTube Presentation](./4_YouTube_Presentation)  
-5. [References](./5_References)
+1. [Ethical Business Plan](./Ethical-Business-Plan)  
+2. [Cultural Policy](./Cultural-Policy)  
+3. [Ethics Policy](./Ethics-Policy)  
+4. [YouTube Presentation](./YouTube-Presentation)  
+5. [References](./References)
 
 ---
 
