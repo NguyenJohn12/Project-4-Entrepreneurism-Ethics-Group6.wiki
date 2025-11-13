@@ -213,15 +213,3 @@ To lower these risks, JobMatch AI will implement the following safeguards:
 These safeguards make trust-building measurable. If employer partnerships rise but trust scores drop, JobMatch AI will review safeguards before expanding further. By grounding partnerships in fairness and oversight, JobMatch AI can ensure that growth does not come at the cost of equity.  
 
 ---
-
-### References  
-
-- Epic Games, Inc. v. Apple Inc., 559 F. Supp. 3d 898 (N.D. Cal. 2021).  
-- Lazar, J., Goldstein, D. F., & Taylor, A. (2017). *Ensuring Digital Accessibility through Process and Policy*. Morgan Kaufmann.  
-- General Data Protection Regulation (GDPR).  
-- California Consumer Privacy Act (CCPA).  
-- Equal Employment Opportunity (EEO) laws.  
-- EU AI Act.  
-- JobMatch AI Internal Document (2025). *OKR 4: Establishing Partnerships & Trust*.  
-
----
