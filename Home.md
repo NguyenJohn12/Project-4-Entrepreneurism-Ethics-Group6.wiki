@@ -45,8 +45,3 @@ This project explores the ethical, cultural, and societal implications of such a
 All references follow the **ACM Citation Style**, as required in the project guidelines.  
 Each citation is referenced at least once in the report content.
 
----
-
-## Notes for Reviewers
-This GitHub Wiki represents the **complete version** of our final project.  
-Each section corresponds directly to the sections of the submitted PDF and adheres to the structure requested in the **Project 4 guidelines** for peer review.
