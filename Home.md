@@ -24,11 +24,10 @@ This project explores the ethical, cultural, and societal implications of such a
 
 | Item | Description | Link |
 |------|--------------|------|
-| **1. PDF Report** | Full written report including Ethical Business Plan, Cultural Policy, Ethics Policy, and References | [View Report (PDF)](link-to-your-pdf) |
-| **2. MP4 Presentation** | Video presentation overview of JobMatch AI | [Download MP4](link-to-your-mp4) |
-| **3. YouTube Presentation** | Public version of the presentation on YouTube | [Watch on YouTube](https://youtu.be/your-video-id) |
+| **1. PDF Report** | Full written report including Ethical Business Plan, Cultural Policy, Ethics Policy, and References | [View Report (PDF)](report.pdf) |
+| **2. MP4 Presentation** | The MP4 file is too large, see YouTube Video | [Dead Link](dead) |
+| **3. YouTube Presentation** | Public version of the presentation on YouTube | [Watch on YouTube](https://youtu.be/-gin-q6AOH8) |
 
-*❗❗❗ REPLACE LINKS BEFORE SUBMISSION*
 
 ---
 
