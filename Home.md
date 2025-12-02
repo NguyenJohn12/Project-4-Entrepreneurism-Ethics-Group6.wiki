@@ -24,7 +24,7 @@ This project explores the ethical, cultural, and societal implications of such a
 
 | Item | Description | Link |
 |------|--------------|------|
-| **1. PDF Report** | Full written report including Ethical Business Plan, Cultural Policy, Ethics Policy, and References | [View Report (PDF)](report.pdf) |
+| **1. PDF Report** | Full written report including Ethical Business Plan, Cultural Policy, Ethics Policy, and References | [View Report (PDF)](https://github.com/NguyenJohn12/Project-4-Entrepreneurism-Ethics-Group6/blob/main/Report.pdf) |
 | **2. MP4 Presentation** | The MP4 file is too large, see YouTube Video | [Dead Link](dead) |
 | **3. YouTube Presentation** | Public version of the presentation on YouTube | [Watch on YouTube](https://youtu.be/-gin-q6AOH8) |
 
