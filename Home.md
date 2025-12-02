@@ -6,10 +6,10 @@
 ---
 
 ## Group Members
-- AbdelHakim  
-- Nayef  
-- John  
-- Monisha  
+- AbdelHakim Tebbal
+- Nayef Jaber
+- John Nguyen
+- Monisha Turan
 
 ---
 
@@ -36,7 +36,6 @@ This project explores the ethical, cultural, and societal implications of such a
 1. [Ethical Business Plan](./Ethical-Business-Plan)  
 2. [Cultural Policy](./Cultural-Policy)  
 3. [Ethics Policy](./Ethics-Policy)  
-4. [YouTube Presentation](./YouTube-Presentation)  
 5. [References](./References)
 
 ---
